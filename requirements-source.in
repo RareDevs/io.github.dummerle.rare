@@ -1,20 +1,19 @@
-build==1.6.1
+build==1.5.0
 certifi==2026.11.20
 charset-normalizer==3.5.3
 filelock==4.7.0
 idna==3.22
-installer==1.1.0
+installer==1.0.1
 legendary-gl @ git+https://github.com/RareDevs/legendary@f4eb86aaed33e58c1e2782201a2e9aa7a679b22c
-packaging==26.3
+packaging==25.0
 pypresence==4.6.2
-pyproject_hooks==1.3.3
+pyproject_hooks==1.2.0
 QtAwesome==1.4.2
 QtPy==2.4.3
 requests==2.34.2
 requests-futures==1.1.0
-setuptools==80.10.2
-setuptools-scm==10.3.4
+setuptools==82.0.1
+setuptools-scm==10.0.5
 urllib3==2.8.1
-vcs-versioning==2.6.0
+vcs-versioning==1.1.1
 vdf @ git+https://github.com/solsticegamestudios/vdf@f47c683c1330f0fcddec034fd49c26e41acd63f2
-wheel==0.48.0
